@@ -1,0 +1,77 @@
+{
+  "longitude": -119.7833639,
+  "input_id": "48f98cb7-6f58-4882-9724-5d6d412eba8b",
+  "link": "https://www.google.com/maps/place/RoofCore+Supply/data=!4m7!3m6!1s0x80945fa7e244aa25:0x33b4d2d6856ce644!8m2!3d36.7376654!4d-119.7833639!16s%2Fg%2F11z0pgx5sc!19sChIJJapE4qdflIARROZshdbStDM?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "3725834610545583684",
+  "title": "RoofCore Supply",
+  "categories": [
+    "Roofing supply store"
+  ],
+  "category": "Roofing supply store",
+  "address": "P St, Fresno, CA 93721",
+  "open_hours": {},
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(775) 971-8762",
+  "plus_code": "P6Q8+3M Fresno, California",
+  "review_count": 0,
+  "review_rating": 0,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "latitude": 36.7376654,
+  "longtitude": -119.7833639,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x80945fa7e244aa25:0x33b4d2d6856ce644",
+  "street_view_url": "",
+  "place_id": "ChIJJapE4qdflIARROZshdbStDM",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "",
+    "name": "RoofCore Supply (Owner)",
+    "link": ""
+  },
+  "complete_address": {
+    "borough": "Downtown",
+    "street": "P St",
+    "city": "Fresno",
+    "postal_code": "93721",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible entrance",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [],
+  "user_reviews_extended": null,
+  "emails": null
+}
